@@ -8,8 +8,7 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-![Last commit](https://img.shields.io/github/last-commit/YOUR_USERNAME/Ledgerly-Expense-Tracker)
-![Repo size](https://img.shields.io/github/repo-size/YOUR_USERNAME/Ledgerly-Expense-Tracker)
+
 
 </div>
 
