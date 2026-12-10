@@ -107,4 +107,4 @@ npm run dev
 
 ## 👨‍💻 Credits
 
-Original author: **Aniket Roy** ([original repository](https://github.com/royaniket8787/ledgerly))
+Original author: **Ramya Kamal Das** ([original repository](https://github.com/ramyakamaldas-sketch/Ledgerly-Expense-Tracker-main/tree/main))
